@@ -1,0 +1,9 @@
+{
+  "editor.defaultFormatter": "biomejs.biome",
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.biome": "explicit"
+  },
+  "biome.lspBin": "./node_modules/@biomejs/biome/bin/biome",
+  "cSpell.words": ["appsscript", "clasprc"]
+}

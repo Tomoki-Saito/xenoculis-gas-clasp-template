@@ -1,0 +1,28 @@
+{
+  "name": "@xenoculis/gas-clasp-template",
+  "version": "1.0.0",
+  "description": "Google Apps Script project template with TypeScript + Vite + clasp",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "biome check src/ *.mts",
+    "lint:fix": "biome check --write src/ *.mts",
+    "format": "biome format --write src/ *.mts",
+    "format:check": "biome format src/ *.mts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --passWithNoTests",
+    "bundle": "vite build && cp src/appsscript.json dist/",
+    "build": "pnpm run lint && pnpm run typecheck && pnpm run test && pnpm run bundle",
+    "push": "pnpm run build && clasp push --force",
+    "open": "clasp open-script",
+    "open:container": "clasp open-container"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.15",
+    "@types/google-apps-script": "~2.0.8",
+    "rollup-plugin-google-apps-script": "~2.0.2",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.1",
+    "vitest": "^4.0.18"
+  }
+}

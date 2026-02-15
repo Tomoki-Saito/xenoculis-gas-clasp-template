@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# clasp credentials
+.clasprc.json
+
+# OS files
+.DS_Store
