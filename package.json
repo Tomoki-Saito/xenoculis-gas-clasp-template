@@ -22,7 +22,7 @@
     "@types/google-apps-script": "~2.0.8",
     "rollup-plugin-google-apps-script": "~2.0.2",
     "typescript": "~5.9.3",
-    "vite": "^7.3.1",
+    "vite": "^7.3.8",
     "vitest": "^4.0.18"
   }
 }
